@@ -2,8 +2,6 @@ import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Dashboard from './pages/Dashboard';
 import PostJob from './pages/PostJob';
 
-
-
 export default function App() {
   return (
     <Router>
