@@ -2,7 +2,6 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Upload, Plus, ArrowLeft } from 'lucide-react';
 
-
 import {
   uploadJDAndCreateJob,
   createJob,
